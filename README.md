@@ -1,3 +1,4 @@
+<img width="543" height="432" alt="Unknown" src="https://github.com/user-attachments/assets/b903dde2-8b1c-46a2-a672-6698f7a907fe" />
 # Random Matrix Theory for Filtering Stock Correlations
 
 ## Question
